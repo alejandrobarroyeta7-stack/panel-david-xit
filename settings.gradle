@@ -1,0 +1,2 @@
+rootProject.name = "PanelDavidXit"
+include ':app'
